@@ -4,7 +4,7 @@
 
 @section('content')
 <div class="container mt-5">
-    <h2 class="fw-bold text-primary mb-4">
+    <h2 class="fw-bold text-dark mb-4">
         <i class="bi bi-bag-check-fill me-2"></i> Daftar Pembelian
     </h2>
 
@@ -15,7 +15,6 @@
         </div>
     @endif
 
-    {{-- Jika tidak ada pembelian --}}
     @if ($purchases->isEmpty())
         <div class="alert alert-info shadow-sm">
             <i class="bi bi-info-circle me-1"></i> Anda belum membeli produk apapun.
@@ -56,7 +55,6 @@
     @endif
 </div>
 
-{{-- Style tambahan --}}
 <style>
     .table-hover tbody tr:hover {
         background-color: rgba(0, 123, 255, 0.05);

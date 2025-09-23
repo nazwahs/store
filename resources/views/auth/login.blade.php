@@ -52,7 +52,7 @@
 
                 <div class="text-center mt-3">
                     <small class="text-muted">Sudah punya akun?</small>
-                    <a href="{{ route('login') }}" 
+                    <a href="{{ route('register') }}" 
                     style="color: rgba(60, 50, 65, 1); font-weight: 600; text-decoration: none;"> Daftar Sekarang
                     </a>
                 </div>
